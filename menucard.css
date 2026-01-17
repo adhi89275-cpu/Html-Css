@@ -1,0 +1,62 @@
+body{
+    background-color: bisque;
+    background-image: url(restaurent\ 1.jpg);
+    background-blend-mode: overlay;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.head{
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       text-align: right;
+       text-decoration: underline;
+}
+.head1{
+    font-family: fantasy;
+    text-align: center;
+    text-decoration: underline; 
+}
+.head2{
+    font-family:cursive;
+    text-align:center;
+    text-decoration: underline;
+}
+.head3{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+}
+.head4{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.head5{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline;
+}
+.div1 a{
+     text-decoration:none;
+     color: rgb(19, 19, 1);
+     font-size: large;
+     font-family: cursive;
+}
+.div1 li{
+    list-style-type: none;
+    text-align: center;
+    
+}
+.head6{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: underline;
+}
+.div2 li{
+    list-style-type: none;
+    text-align: center;
+}
+.div2 a{
+    text-decoration: none;
+    color: black;
+font-size: larger;
+font-family: cursive;
+}

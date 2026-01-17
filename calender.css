@@ -1,0 +1,23 @@
+table{
+    text-align: center;
+    height: 400px;
+    width: 700px;
+    font-weight: bolder;
+}
+h2{
+    text-align: center;
+    color: blue;
+}
+.class1{
+    background-color: rgb(228, 128, 6);
+    color: rgb(246, 246, 7);
+    font-family: sans-serif;
+
+}
+body{
+    background-image: url(calender2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}

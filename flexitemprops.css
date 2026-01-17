@@ -1,0 +1,44 @@
+.container{
+    background-color: rgb(10, 44, 106);
+    display: flex;
+    padding: 10px;
+    width: 250px;
+    gap: 10px;
+    padding: 10px;
+}
+.box{
+    width: 250px;
+    background-color: rgb(10, 198, 10);
+    padding: 20px;
+    border: 1px solid;
+}
+.item1{
+    flex-grow: 4;
+}
+.item2{
+    flex-grow:1 ;
+}
+.item3{
+    flex-grow:2;
+}
+/* .shrink{
+    display: flex;
+    gap: 20px;
+    background-color: aqua;
+    padding: 25px;
+    margin-top: 50px;
+    width: 200px;
+} */
+.item{
+    padding: 20px;
+    background-color: blueviolet;
+}
+.item1{
+    flex-shrink: 2;
+}
+.item2{
+    flex-shrink: 0;
+}
+.item3{
+    flex-shrink: 1;
+}

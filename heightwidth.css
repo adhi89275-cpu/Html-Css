@@ -1,0 +1,14 @@
+.box{
+    background-color: cornflowerblue;
+    padding: 20px;
+    border: 3px dashed aqua;
+    /* max width */
+    min-width: 400px;
+    max-width: 600px;
+    /* max height */
+    min-height: 150;
+    max-height: 250px;
+    margin: auto;
+    overflow-y: auto;
+
+}

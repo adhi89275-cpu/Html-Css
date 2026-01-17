@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(8, 18, 1);
+    padding: 2px;
+    border: 10px solid rgb(228, 174, 174);
+    overflow-x: auto;
+}
+.box{
+    width: 150px;
+    height: 100px;
+    background-color: rgb(4, 61, 104);
+    color: rgb(0, 5, 10);
+    margin: 30px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+
+    font-size: 50px;
+    border-radius: 50px;
+}

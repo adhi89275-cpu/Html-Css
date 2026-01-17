@@ -1,0 +1,34 @@
+.div1{
+    background-color: brown;
+    color: black;
+    /* margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px; */
+    margin: 150px;
+    padding: 60px;
+    border: 10px dashed black;
+
+}
+.div2{
+    background-color: rgb(18, 0, 17);
+    color: rgb(3, 193, 245);
+    /* margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px; */
+    margin: 150px;
+    padding: 75px;
+    border: 20px solid black;
+}
+.div3{
+    background-color: rgb(2, 253, 123);
+    color: rgb(243, 76, 4);
+    /* margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px; */
+    margin: 100px;
+    padding: 50px;
+    border: 40px groove black;
+}
